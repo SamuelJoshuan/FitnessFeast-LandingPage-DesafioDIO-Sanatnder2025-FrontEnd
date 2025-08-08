@@ -7,10 +7,7 @@ O layout foi inspirado no projeto da [Rafaella Ballerini](https://github.com/raf
 ## 🚀 Tecnologias utilizadas
 - **HTML5**  
 - **CSS3***
-
-## 📸 Prévia do Projeto
-![Prévia do FitnessFeast](./screenshot.png)
-
+  
 ## 📚 Aprendizados
 - Organização de conteúdo em seções semânticas.  
 - Uso de **Flexbox** para criar layouts flexíveis e alinhados.  
